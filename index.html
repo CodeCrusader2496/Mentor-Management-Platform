@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JEANY TRADE ACADEMY</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><b>JT</b><span>JEANY TRADE<br><em>ACADEMY</em></span></div>
+    <p class="nav-label">ACADEMY</p>
+    <nav id="navigation"></nav>
+    <div class="demo"><b>Demo environment</b><p>Sample data is stored in this browser. No live brokers or payments.</p></div>
+  </aside>
+
+  <main>
+    <header class="topbar">
+      <button class="menu" id="menu">☰</button>
+      <div><h2 id="pageTitle">Dashboard</h2><small>Welcome to your academy.</small></div>
+      <div class="top-actions">
+        <button class="role active" data-role="admin">Admin</button>
+        <button class="role" data-role="student">Student</button>
+        <button class="avatar">JM</button>
+      </div>
+    </header>
+
+    <section id="view"></section>
+    <footer>© 2026 JEANY TRADE ACADEMY · JEANY Web Studios</footer>
+  </main>
+</div>
+
+<div id="modal" class="modal">
+  <div class="modal-box">
+    <button class="close" id="close">×</button>
+    <h2 id="modalTitle"></h2>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
+
